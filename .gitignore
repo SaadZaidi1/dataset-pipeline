@@ -36,6 +36,11 @@ htmlcov/
 # Logs and local runtime output
 *.log
 
+# Generated data files (keep structure, ignore content)
+data/raw/
+data/processed/
+data/final/
+
 # Editor and OS files
 .vscode/
 .idea/
