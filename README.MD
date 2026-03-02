@@ -7,7 +7,7 @@ security best practices.
 ## Setup
 
 ```bash
-python -m venv venv
+python3 -m venv venv
 source venv/bin/activate       # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -33,6 +33,8 @@ python main.py --stage generate --backend groq     # or ollama
 python main.py --stage validate
 python main.py --stage merge
 ```
+
+**Note:** After activating the venv, use `python` (not `python3`). If running without venv activation, use `./venv/bin/python` instead.
 
 ## Inspect your data at any stage
 
