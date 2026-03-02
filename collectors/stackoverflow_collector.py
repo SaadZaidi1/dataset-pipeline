@@ -23,7 +23,6 @@ class StackOverflowCollector:
     def __init__(self):
         self.output_dir = Path("data/raw/stackoverflow")
         self.output_dir.mkdir(parents=True, exist_ok=True)
-        # optional: add STACKOVERFLOW_KEY to .env for higher rate limits
         self.api_key = os.getenv("STACKOVERFLOW_KEY", None)
 
     def _get(self, endpoint: str, params: dict) -> dict:
